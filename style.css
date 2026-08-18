@@ -26,6 +26,9 @@ body{
     gap: 20px;
     list-style: none;
 }
+.nav-links a{
+    color: black;
+}
 .hero{
     display: flex;
     justify-content: space-between;
